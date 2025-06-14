@@ -86,7 +86,7 @@ You've successfully run and modified your React Native App. :partying_face:
 
 # Integration with Tracky
 
-### Step 2: Incorporating Tracky Code
+### Step 1: Incorporating Tracky Code
 Firstly, add the `tracky.ts` file to your project, which can be found in the project root `./tracky.ts`.
 
 Please, check the `./App.tsx` in the project root to see a working example of how to use `Tracky` instance.
@@ -100,7 +100,7 @@ const CONFIG = {
 };
 ```
 
-### Step 3: Updating AppsFlyer SDK Configuration 
+### Step 2: Updating AppsFlyer SDK Configuration 
 Before usage, update the `<YOUR_DEV_KEY>`, `<APPLE_APP_ID>` and `<TRACKY_WEBSITE_ID>` parameters of the `Tracky` initializer:
 ```swift
     let tracky = Tracky(
@@ -139,7 +139,7 @@ Here's how it can be created in your App.tsx:
   }, []);
 ```
 
-### Step 4: Event Handling
+### Step 3: Event Handling
 - Refer to `Tracky.swift` for event sending examples. You can trigger events once a deepLink is received. `Tracky.swift` handles this automatically. 
 Some examples:
 - `StartTrial`:  To track trials, use the `trackStartTrial()` method in `Tracky.swift`. Refer to `Tracky.swift` for more details.
