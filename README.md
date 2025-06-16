@@ -140,10 +140,10 @@ Here's how it can be created in your App.tsx:
 ```
 
 ### Step 3: Event Handling
-- Refer to `Tracky.swift` for event sending examples. You can trigger events once a deepLink is received. `Tracky.swift` handles this automatically. 
+- Refer to `tracky.ts` for event sending examples. You can trigger events once a deepLink is received. `tracky.ts` handles this automatically. 
 Some examples:
-- `StartTrial`:  To track trials, use the `trackStartTrial()` method in `Tracky.swift`. Refer to `Tracky.swift` for more details.
-- `Purchase`: To track purchases, use the `trackPurchase(currency:value:)` method in `Tracky.swift`. Currency and value parameters are mandatory. Example: `trackPurchase(currency: "USD",value: "9,99")`
+- `StartTrial`:  To track trials, use the `trackStartTrial()` method in `tracky.ts`. Refer to `tracky.ts` for more details.
+- `Purchase`: To track purchases, use the `trackPurchase(currency:value:)` method in `tracky.ts`. Currency and value parameters are mandatory. Example: `trackPurchase(currency: "USD",value: "9,99")`
 Refer to `tracky.ts` for more details. 
 
 ## Testing Your Integration
