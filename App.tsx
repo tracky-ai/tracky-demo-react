@@ -47,7 +47,7 @@ const App: React.FC = () => {
 
   // Purchase button handler
   const purchaseButtonAction = async () => {
-    await trackyRef.current?.trackPurchase('USD', '9,99');
+    await trackyRef.current?.trackPurchase('USD', '9.99');
   };
 
   // Add to cart button handler
